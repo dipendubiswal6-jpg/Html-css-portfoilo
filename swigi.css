@@ -1,0 +1,409 @@
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    width: 100%;
+    height: 79px;
+    background-color: #FFFFFF;
+    box-shadow: 0px 15px 40px -20px rgba(40, 44, 63, .15);
+    display: flex;
+    justify-content: space-evenly;
+    position: fixed;
+    top: 0px;
+    z-index: 100;
+}
+
+.leftnav{
+    width: 15%;
+    height: 100%;
+    /* background-color: green; */
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 0px 20px;
+}
+.leftnav>.other{
+    width: 60%;
+    height: 100%;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+.leftnav>.other>span:first-child{
+   border-bottom: 2px solid black;
+   padding-bottom: 5px;
+   font-weight: bolder;
+   cursor: pointer;
+
+}
+.leftnav>.other>span:first-child:hover{
+    color: #FF5200;
+    border-bottom-color: #FF5200;
+}
+.rightnav{
+    width: 55%;
+    height: 100%;
+    /* background-color: blue; */
+}
+.rightnav>ul{
+    width: 100%;
+    height: 100%;
+    color: #1B1E24;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-size: larger;
+    text-transform: capitalize;
+    font-weight: 400;
+    list-style: none;
+}
+.rightnav>ul>li:hover{
+    color: #FF5200;
+    cursor: pointer;
+}
+.cartitem{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    /* background-color: green; */
+}
+.cart{
+    width: 350px;
+    height: 200px;
+    position: absolute;
+    top: 100%;
+    right: -30%;
+    display: none;
+    background-color: whitesmoke;
+    z-index: 2;
+    border-top: 2px solid #FF5200;
+    border-radius: 2px;
+    box-shadow: 0px 0px 25px 10px gainsboro;
+}
+.cartitem:hover>.cart{
+    display: block;
+}
+
+
+.cart::after{
+    content: "";
+    width: 15px;
+    height: 15px;
+    background-color: whitesmoke;
+    position: absolute;
+    right: 15%;
+    top: -9px;
+    z-index: 7;
+    transform: rotate(45deg);
+    border-left: 2px solid #FF5200;
+    border-top: 2px solid #FF5200;
+}
+
+/* navbar css completed */
+
+
+.hiding{
+    height: 45px;
+    width: 76%;
+     /* background-color: blue;  */
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    position: relative;
+    top: 100px;
+    
+}
+.leftarrow{
+    height: 100%;
+    width: 30px;
+    border-radius: 50%;
+    background-color: rgb(185, 167, 167);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+}
+.rightarrow{
+    height: 100%;
+    width: 30px;
+    border-radius: 50%;
+    background-color: rgb(185, 167, 167);
+     display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* whats on your mind */
+
+.foodouter{
+    height: 237px;
+    width: 76%;
+    /* background-color: red; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+     position: relative;
+    top: 100px;
+    
+    
+}
+.foodlist{
+    height: 100%;
+    width:150px;
+     /* background-color:blue; */
+     display: flex;
+     align-items: center;
+     flex-wrap: wrap;
+     align-content: center;
+     justify-content: center;
+     font-weight: normal;
+     font-size: 20px;
+     color: #434447;
+     
+}
+ .food1{
+     height: 40%;
+    width:150px;
+    /* background-color:green; */
+    background-image: url("https://img.freepik.com/premium-photo/dosa-with-tangy-chutney-white-background-dosa-fast-food-picture-photography_1020697-117056.jpg");
+    background-size: cover;
+} 
+.food2{
+    height: 40%;
+    width:150px;
+    /* background-color:green; */
+    background-image: url("https://img.freepik.com/premium-photo/south-indian-street-food-idli-craze-white-background-idli-picture-photography_1020697-111249.jpg?w=2000");
+    background-size: cover;
+} 
+.food3{
+    height: 40%;
+    width:150px;
+    /* background-color:green; */
+    background-image: url("https://static.vecteezy.com/system/resources/previews/015/933/677/large_2x/sambar-vada-or-medu-vadai-with-sambhar-and-chutney-popular-south-indian-snack-or-breakfast-free-photo.jpg");
+    background-size: cover;
+} 
+.food4{
+    height: 40%;
+    width:150px;
+    /* background-color:green; */
+    background-image: url("https://img.freepik.com/premium-photo/upma-made-samolina-rava-upma-most-famous-south-indian-breakfast-item-which-is-arranged-plate-lined-with-fresh-banana-leaf-placed-white-textured-background_527904-2723.jpg?w=900");
+    background-size: cover;
+} 
+.food5{
+    height: 40%;
+    width:150px;
+    /* background-color:green; */
+    background-image: url("https://images.rawpixel.com/image_social_landscape/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTAxL3Jhd3BpeGVsX29mZmljZV8yNF9wbGF0ZV9vZl90aXJhbWlzdV9jYWtlX2lzb2xhdGVkX29uX3doaXRlX2JhY19kMmQ1N2Q0ZS01NDBjLTQ2OTItYjNkNi1iYTJlOGU3Y2NkZWRfMS5qcGc.jpg");
+    background-size: cover;
+} 
+.food6{
+    height: 40%;
+    width:150px;
+    /* background-color:green; */
+    background-image: url("https://img.freepik.com/premium-photo/indian-cuisine-dal-with-isolated-white-background_765582-16406.jpg?w=2000");
+    background-size: cover;
+} 
+.food7{
+    height: 40%;
+    width:150px;
+    /* background-color:green; */
+    background-image: url("https://img.freepik.com/premium-photo/fried-chicken-white-plate-isolated-white-background-with-clipping-path-junk-food-high-calorie_39768-8461.jpg");
+    background-size: cover;
+} 
+
+/* FOODS ARE COMPLETED */
+
+.resturant{
+    height: 70px;
+    width: 76%;
+    /* background-color: blue; */
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+     position: relative;
+    top: 100px;
+    
+}
+.leftarrow{
+    height: 100%;
+    width: 40px;
+    border-radius: 50%;
+    background-color: rgb(185, 167, 167);
+    display: flex;
+    align-items: center;
+    justify-content: center;  
+}
+.rightarrow{
+    height: 100%;
+    width: 40px;
+    border-radius: 50%;
+    background-color: rgb(185, 167, 167);
+     display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* bhubaneswor will bi completed */
+
+.resturantouter{
+    height: 375px;
+    width: 76%;
+    /* background-color: red; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     position: relative;
+    top: 100px;
+
+}
+.resturantlist{
+    height: 100%;
+    width:270px;
+      /* background-color:blue;  */
+     display: flex;
+     align-items: start;
+     flex-wrap: wrap;
+     align-content: start;
+     
+     font-weight: normal;
+     font-size: 20px;
+     color: #434447;
+     
+}
+ .resturant1{
+     height: 50%;
+    width:300px;
+    /* background-color:green; */
+    background-image: url("https://themenuspot.uk/wp-content/uploads/2025/08/featured-image-for-The-Ship-INN-restaurant-menu-menuspotuk.png");
+    background-size: cover;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    
+
+} 
+.resturant2{
+    height: 50%;
+    width:300px;
+    /* background-color:green; */
+    background-image: url("https://menuspot.uk/wp-content/uploads/2025/12/featured-image-for-village-pizza-and-chicken-restaurant-menu-menuspotuk.jpg");
+    background-size: cover;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+} 
+.resturant3{
+    height: 50%;
+    width:300px;
+    /* background-color:green; */
+    background-image: url("https://thumbs.dreamstime.com/b/array-japanese-style-western-dishes-artfully-displayed-featured-dishes-include-beef-steak-vegetables-fish-chips-401930144.jpg");
+    background-size: cover;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+} 
+.resturant4{
+    height: 50%;
+    width:300px;
+    /* background-color:green; */
+    background-image: url("https://mcdonaldsmenu.uk/wp-content/uploads/2025/02/Mcdonalds-Featured-768x768.webp");
+    background-size: cover;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+} 
+
+.gap{
+    height: 10px;
+    width: 100%;
+}
+.rating{
+    height: 100px;
+    width: 100%;
+    /* background-color: white; */
+    line-height: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+}
+section{
+    display: flex;
+    justify-content: center;
+}
+hr{
+     position: relative;
+    top: 100px;
+
+}
+
+
+/* resturant competed */
+
+.exprience{
+    height: 70px;
+    width: 76%;
+     /* background-color: blue;  */
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    position: relative;
+    top: 100px;
+    
+}
+.playstore{
+    height: 100%;
+    width: 200px;
+    /* border-radius: 50%; */
+    background-color:black;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    color: white;
+    border-radius: 10px;
+}
+.applestore{
+    height: 100%;
+    width: 200px;
+    /* border-radius: 50%; */
+    background-color:black;
+    display: flex;
+    align-items: center;
+    
+    padding: 10px;
+    color: white;
+    border-radius: 10px;
+    
+
+}
+
+/* exprience complited */
+
+
+.footer{
+     position: relative;
+    top: 100px;
+    
+    height: 500px;
+    width: 70%;
+    background-color: #e8d6d6;
+    /* background-color: red; */
+    display: flex;
+    justify-content: space-between;
+
+}
+.footerbox{
+    height: 100%;
+    width: 15%;
+    /* background-color: blue; */
+}
+.logoimg{
+    height: 75px;
+    width: 78%;
+    /* background-color:green; */
+    background-image: url("https://shayariway.com/wp-content/uploads/2024/10/swiggy-logo-768x525.jpg");
+    background-size: cover;
+}
